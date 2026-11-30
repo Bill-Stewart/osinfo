@@ -1,5 +1,11 @@
 # osinfo Version History
 
+## 1.1.1 (2026-11-30)
+
+* Version bump due to error in release package number.
+
+* Minor tweaks.
+
 ## 1.1.0 (2026-02-26)
 
 * `--displayversion` option was being ignored; fixed.

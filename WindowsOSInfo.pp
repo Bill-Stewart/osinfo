@@ -50,7 +50,7 @@ type
     ProductTypeWorkstation = VER_NT_WORKSTATION,
     ProductTypeServer      = VER_NT_SERVER);
   TWindowsOSInfo = record
-    Architecture:   TProcessorArchitecture;
+    Architecture:     TProcessorArchitecture;
     BuildNumber:      DWORD;
     BuildRevision:    DWORD;
     DisplayVersion:   string;
